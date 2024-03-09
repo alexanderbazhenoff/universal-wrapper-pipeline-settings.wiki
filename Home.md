@@ -9,7 +9,6 @@
  [**Russian**](https://github.com/alexanderbazhenoff/universal-wrapper-pipeline-settings/wiki)
 </div>
 <!-- markdownlint-disable MD033 MD041 -->
-<div align='center'>
 ## Описание
 
 Jenkins Universal Wrapper Pipeline позволяет создавать multistage pipeline'ы с помощью описания действий в yaml файлах.
