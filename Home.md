@@ -108,6 +108,6 @@ environment for the run" и в поле "Properties Content" выпадающе�
 например:
 
 ```properties
-JUWP_SETTINGS_GIT_URL=http://github.com/my_usrrname/my_universal-wrapper-pipeline-settings-repository
+JUWP_SETTINGS_GIT_URL=http://github.com/my_username/my_universal-settings-repository
 JUWP_DEFAULT_SETTINGS_GIT_BRANCH=my_branch
 ```
